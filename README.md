@@ -129,8 +129,8 @@ The screenshots were re-saved without metadata. The 3DEXPERIENCE model files sta
 1. Dassault Systèmes, [DELMIA Ergonomics](https://www.3ds.com/products/delmia/industrial-engineering/ergonomics), product page.
 2. Dassault Systèmes, [*Ergonomics Evaluation*](https://www.3ds.com/fileadmin/PRODUCTS-SERVICES/DELMIA/PDF/DM-12848-Ergo-Evaluation-Human-Activities-Datasheet-Equity-Update_HR.pdf), DELMIA datasheet: manikin creation, placement and manipulation, reach envelopes, vision window, balance.
 3. Dassault Systèmes, [*Ergonomics Analysis*](https://www.3ds.com/fileadmin/PRODUCTS-SERVICES/DELMIA/PDF/DM-12847-Ergo-Analysis-Human-Activities-Datasheet_HR_01.pdf), DELMIA datasheet: RULA, lifting and lowering, push, pull and carry, biomechanics.
-4. L. McAtamney and E. N. Corlett, "RULA: a survey method for the investigation of work-related upper limb disorders", *Applied Ergonomics*, 24(2), 91–99, 1993.
-5. Cornell University Ergonomics Web, [RULA](https://www.ergo.human.cornell.edu/ahRULA.html): the scoring sheet and how to use it.
+4. L. McAtamney and E. N. Corlett, "RULA: a survey method for the investigation of work-related upper limb disorders", *Applied Ergonomics*, 24(2), 91–99, 1993. [doi:10.1016/0003-6870(93)90080-S](https://doi.org/10.1016/0003-6870%2893%2990080-S)
+5. Cornell University Ergonomics Web, [RULA](https://web.archive.org/web/20261013101531/https://ergo.human.cornell.edu/ahRULA.html): the scoring sheet and how to use it (Internet Archive copy; the live page currently fails with a certificate error).
 
 ---
 
