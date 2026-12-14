@@ -108,15 +108,6 @@ The side view shows what the posture involves: the hips, knees and ankles are al
 
 **What a RULA score would say.** RULA (Rapid Upper Limb Assessment) rates each body part in bands [4, 5]: the upper arm from 1 (within 20° of hanging) to 4 (raised more than 90°), the trunk from 1 (upright) to 4 (bent more than 60°), and similarly for the lower arm, wrist, neck and legs. It then combines the bands, together with the load and how long the posture is held, into a final score from 1 (acceptable) to 7 (investigate and change now). In the drill posture the upper arm is raised about 80° from hanging, even more relative to the bent trunk, and the trunk is bent 35 to 40°. Both sit in band 3 or above. In the screwdriver posture the upper arm hangs within about 20° and the trunk is nearly upright, which puts them in band 1 or 2. I did not run DELMIA's RULA analysis during the labs, so these are my estimates, not scores from the software.
 
-## Files
-
-```
-├── README.md
-└── images/   the 13 screenshots from my report, in the order of the exercises
-```
-
-The screenshots were re-saved without metadata. The 3DEXPERIENCE model files stay on the course platform and are not included.
-
 ## References
 
 1. Dassault Systèmes, [DELMIA Ergonomics](https://www.3ds.com/products/delmia/industrial-engineering/ergonomics), product page.
