@@ -11,7 +11,7 @@ Ergonomic problems are cheapest to fix before anything is built. Digital human m
 | **Work** | Individual; report handed in on 20 February 2026 |
 | **Software** | 3DEXPERIENCE: DELMIA Ergonomics Evaluation (exercises 1 to 3) and DELMIA Ergonomics at Work (exercises 4 and 5) |
 
-## At a glance
+## Summary
 
 The labs used one access platform and five exercises: the manikin standing on the third step; the same with its left hand on the handrail; crouching on the top landing and holding the middle guard-rail with both hands; holding a hand drill; and holding a screwdriver. Between them they covered the basic skills: creating a manikin, placing it on a surface, moving its body segments into a posture, and making its hands grasp a rail or a tool.
 
@@ -35,7 +35,7 @@ All five exercises use the same **mobile access platform**: a flight of steps wi
 | 4 | Grasp the hand drill | At the top, leaning over the guard-rail | Drill held at arm's length | Ergonomics at Work |
 | 5 | Grasp the screwdriver | At the top, behind the guard-rail | Screwdriver held at waist height | Ergonomics at Work |
 
-## 1  A manikin of myself on the third step
+## 1  Exercise: create a manikin of myself and place it in the middle of the 3rd step of the platform
 
 ![Manikin standing on the third step](images/ex1_manikin_on_third_step.jpg)
 
@@ -43,7 +43,7 @@ All five exercises use the same **mobile access platform**: a flight of steps wi
 
 The first step is to create the manikin and give it a body. DELMIA sizes a manikin by sex, population, stature and weight; you then place it by clicking the spot where it should stand, or by dragging it there.
 
-## 2  One hand on the handrail
+## 2  Exercise: manikin on the third step of the platform, its left hand grasping the side bar
 
 ![Manikin holding the handrail with its left hand](images/ex2_left_hand_on_handrail.jpg)
 
@@ -56,7 +56,7 @@ The first step is to create the manikin and give it a body. DELMIA sizes a manik
 
 *Figure 3. The same posture from behind (left) and from the front (right). The arm reaches forward and up along the rail, at about shoulder height, with the elbow almost straight.*
 
-## 3  Crouching on the top landing
+## 3  Exercise: manikin at the top of the platform, crouching and grasping the middle horizontal bar with both hands
 
 <p align="center">
   <img src="images/ex3_crouching_front.jpg" width="32%" alt="Crouching, seen from the front">
@@ -68,7 +68,7 @@ The first step is to create the manikin and give it a body. DELMIA sizes a manik
 
 The side view shows what the posture involves: the hips, knees and ankles are all bent, while both feet stay on the landing and both hands stay on the rail.
 
-## 4  Holding the hand drill
+## 4  Exercise: manikin grasping a hand drill
 
 ![Manikin holding the hand drill, side view](images/ex4_drill_side_b.jpg)
 
@@ -81,7 +81,7 @@ The side view shows what the posture involves: the hips, knees and ankles are al
 
 *Figure 6. The drill posture from the other side (left) and from the front (right), where the outstretched arm points at the camera.*
 
-## 5  Holding the screwdriver
+## 5  Exercise: manikin grasping a screwdriver
 
 ![Manikin holding the screwdriver, front view](images/ex5_screwdriver_front.jpg)
 
@@ -108,7 +108,7 @@ The side view shows what the posture involves: the hips, knees and ankles are al
 
 **What a RULA score would say.** RULA (Rapid Upper Limb Assessment) rates each body part in bands [4, 5]: the upper arm from 1 (within 20° of hanging) to 4 (raised more than 90°), the trunk from 1 (upright) to 4 (bent more than 60°), and similarly for the lower arm, wrist, neck and legs. It then combines the bands, together with the load and how long the posture is held, into a final score from 1 (acceptable) to 7 (investigate and change now). In the drill posture the upper arm is raised about 80° from hanging, even more relative to the bent trunk, and the trunk is bent 35 to 40°. Both sit in band 3 or above. In the screwdriver posture the upper arm hangs within about 20° and the trunk is nearly upright, which puts them in band 1 or 2. I did not run DELMIA's RULA analysis during the labs, so these are my estimates, not scores from the software.
 
-## What is in this repository
+## Files
 
 ```
 ├── README.md
@@ -117,7 +117,7 @@ The side view shows what the posture involves: the hips, knees and ankles are al
 
 The screenshots were re-saved without metadata. The 3DEXPERIENCE model files stay on the course platform and are not included.
 
-## Reading
+## References
 
 1. Dassault Systèmes, [DELMIA Ergonomics](https://www.3ds.com/products/delmia/industrial-engineering/ergonomics), product page.
 2. Dassault Systèmes, [*Ergonomics Evaluation*](https://www.3ds.com/fileadmin/PRODUCTS-SERVICES/DELMIA/PDF/DM-12848-Ergo-Evaluation-Human-Activities-Datasheet-Equity-Update_HR.pdf), DELMIA datasheet: manikin creation, placement and manipulation, reach envelopes, vision window, balance.
