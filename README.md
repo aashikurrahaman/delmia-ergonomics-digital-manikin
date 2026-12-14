@@ -11,11 +11,11 @@ Ergonomic problems are cheapest to fix before anything is built. Digital human m
 | **Work** | Individual; report handed in on 20 February 2026 |
 | **Software** | 3DEXPERIENCE: DELMIA Ergonomics Evaluation (exercises 1 to 3) and DELMIA Ergonomics at Work (exercises 4 and 5) |
 
-## In short
+## At a glance
 
-- **Five exercises:** the manikin standing on the third step; the same with its left hand on the handrail; crouching on the top landing and holding the middle guard-rail with both hands; holding a hand drill; holding a screwdriver.
-- **What I practised:** creating a manikin, placing it on a surface, moving its body segments into a posture, and making its hands grasp a rail or a tool.
-- **Looking back** (new on this page): the two tool postures are very different. With the drill, the manikin leans over the guard-rail with its arm stretched out at shoulder height; with the screwdriver, it stands upright with the tool at waist height. Putting a number on that difference with a posture score such as RULA, which DELMIA offers, is what I would add next.
+The labs used one access platform and five exercises: the manikin standing on the third step; the same with its left hand on the handrail; crouching on the top landing and holding the middle guard-rail with both hands; holding a hand drill; and holding a screwdriver. Between them they covered the basic skills: creating a manikin, placing it on a surface, moving its body segments into a posture, and making its hands grasp a rail or a tool.
+
+The two tool postures are very different. With the drill, the manikin leans over the guard-rail with its arm stretched out at shoulder height; with the screwdriver, it stands upright with the tool at waist height.
 
 ## What DELMIA's ergonomics apps do
 
@@ -108,7 +108,7 @@ The side view shows what the posture involves: the hips, knees and ankles are al
 
 **What a RULA score would say.** RULA (Rapid Upper Limb Assessment) rates each body part in bands [4, 5]: the upper arm from 1 (within 20° of hanging) to 4 (raised more than 90°), the trunk from 1 (upright) to 4 (bent more than 60°), and similarly for the lower arm, wrist, neck and legs. It then combines the bands, together with the load and how long the posture is held, into a final score from 1 (acceptable) to 7 (investigate and change now). In the drill posture the upper arm is raised about 80° from hanging, even more relative to the bent trunk, and the trunk is bent 35 to 40°. Both sit in band 3 or above. In the screwdriver posture the upper arm hangs within about 20° and the trunk is nearly upright, which puts them in band 1 or 2. I did not run DELMIA's RULA analysis during the labs, so these are my estimates, not scores from the software.
 
-## Files
+## What is in this repository
 
 ```
 ├── README.md
@@ -117,7 +117,7 @@ The side view shows what the posture involves: the hips, knees and ankles are al
 
 The screenshots were re-saved without metadata. The 3DEXPERIENCE model files stay on the course platform and are not included.
 
-## References
+## Reading
 
 1. Dassault Systèmes, [DELMIA Ergonomics](https://www.3ds.com/products/delmia/industrial-engineering/ergonomics), product page.
 2. Dassault Systèmes, [*Ergonomics Evaluation*](https://www.3ds.com/fileadmin/PRODUCTS-SERVICES/DELMIA/PDF/DM-12848-Ergo-Evaluation-Human-Activities-Datasheet-Equity-Update_HR.pdf), DELMIA datasheet: manikin creation, placement and manipulation, reach envelopes, vision window, balance.
